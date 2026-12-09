@@ -1,3 +1,20 @@
 {
-  "events": []
+  "events": [
+    {
+      "description": "",
+      "end": "2026-12-10T00:04:00.000Z",
+      "id": "death-bound",
+      "loader": "Fabric",
+      "minecraft": "1.21.11",
+      "name": "Deathbound",
+      "package": {
+        "sha256": "75cff2724611af3d961dd6c424c0081985bcea560b666bdd3ac54c2aa1ce1b5b",
+        "size": 1975,
+        "url": "https://github.com/lito-xds/Lio_Eventos/releases/download/death-bound-v1.0.0/death-bound.zip"
+      },
+      "server": "deathboundxd.mcsh.gg",
+      "start": "2026-12-09T00:04:00.000Z",
+      "version": "1.0.0"
+    }
+  ]
 }
